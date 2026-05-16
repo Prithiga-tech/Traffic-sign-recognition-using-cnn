@@ -1,12 +1,10 @@
 # Traffic Sign Recognition using CNN
 
-## 📌 Project Overview
+## Project Overview
 
 This project uses a Convolutional Neural Network (CNN) to recognize and classify traffic signs from images. The model is trained using the German Traffic Sign Recognition Benchmark (GTSRB) dataset and achieves high accuracy in identifying 43 different traffic sign classes.
 
----
-
-## 🚀 Features
+## Features
 
 * Traffic sign image classification
 * CNN-based deep learning model
@@ -15,9 +13,7 @@ This project uses a Convolutional Neural Network (CNN) to recognize and classify
 * Accuracy and loss visualization
 * Confidence score prediction
 
----
-
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Python
 * TensorFlow
@@ -27,18 +23,14 @@ This project uses a Convolutional Neural Network (CNN) to recognize and classify
 * Matplotlib
 * Scikit-learn
 
----
-
-## 📂 Dataset
+## Dataset
 
 Dataset Used: GTSRB (German Traffic Sign Recognition Benchmark)
 
 Kaggle Dataset:
 [https://www.kaggle.com/datasets/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign](https://www.kaggle.com/datasets/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign)
 
----
-
-## ⚙️ Project Workflow
+## Project Workflow
 
 1. Download and extract dataset
 2. Load traffic sign images
@@ -48,9 +40,7 @@ Kaggle Dataset:
 6. Save trained model
 7. Predict uploaded traffic sign images
 
----
-
-## 🧠 CNN Architecture
+## CNN Architecture
 
 * Conv2D Layer
 * ReLU Activation
@@ -60,16 +50,12 @@ Kaggle Dataset:
 * Dense Layer
 * Softmax Output Layer
 
----
-
-## 📊 Model Performance
+## Model Performance
 
 * Training Accuracy: ~98%
 * Test Accuracy: ~99.4%
 
----
-
-## ▶️ How to Run
+## How to Run
 
 ```bash
 pip install tensorflow keras opencv-python matplotlib numpy pandas scikit-learn
@@ -87,9 +73,7 @@ Open:
 Traffic_sign_recognition.ipynb
 ```
 
----
-
-## 📸 Prediction Example
+## Prediction Example
 
 The model predicts:
 
@@ -105,23 +89,17 @@ Traffic Sign: No entry
 Confidence: 99.2%
 ```
 
----
-
-## 💡 Future Improvements
+## Future Improvements
 
 * Real-time webcam detection
 * Mobile app integration
 * Traffic video analysis
 * Deployment using Flask or Streamlit
 
----
+## Author
 
-## 👨‍💻 Author
+Prithiga-tech
 
-Ganga Vijay
-
----
-
-## ⭐ Conclusion
+## Conclusion
 
 This project demonstrates how CNN-based deep learning can accurately recognize traffic signs and support intelligent transportation and autonomous driving systems.
